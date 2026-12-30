@@ -18,8 +18,8 @@ This project flags anomalies in PSM, a multivariate server dataset with 25 featu
 
 | Model | Point-wise F1 | PA F1 | PA%K (K=20) | PA%K (K=50) |
 |---|---|---|---|---|
-| Random guesser | 0.023 | 0.978 | - | - |
-| Z-score | 0.004 | 0.870 | - | - |
+| Random guesser | 0.023 | 0.978 | 0.023 | 0.023 |
+| Z-score | 0.004 | 0.870 | 0.004 | 0.005 |
 | PCA | 0.346 | 0.854 | 0.381 | 0.358 |
 | LSTM autoencoder | 0.077 | 0.884 | 0.078 | 0.077 |
 | Anomaly Transformer | 0.020 | 0.978 | 0.020 | 0.020 |
